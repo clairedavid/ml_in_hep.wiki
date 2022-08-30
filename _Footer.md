@@ -1,1 +1,1 @@
-keep calm and enjoy course prep'ing
+Keep calm and enjoy course prep'ing
