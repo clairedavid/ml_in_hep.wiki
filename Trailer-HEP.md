@@ -4,7 +4,9 @@ _offering a tour - scientific culture - showing the multidisciplinary aspects - 
 
 ## What is particle physics?
 
-For slides: pic on [scientific method](https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method) 
+For slides: 
+* pics on [scientific method](https://www.sciencebuddies.org/science-fair-projects/science-fair/steps-of-the-scientific-method)
+* graph on particle "from concept to discovery" [image](https://external-preview.redd.it/FjCgC3Vz3uzfthWC_bBOz2odTdsA1BFrSbwHkm739FY.png?auto=webp&s=a99e04e27ee86cb279bc6de9c75d6b5d68828a89)
 
 ## The maths in particle physics
 
