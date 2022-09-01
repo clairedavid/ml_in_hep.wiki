@@ -1,0 +1,1 @@
+* [Hide or remove content](https://jupyterbook.org/en/stable/interactive/hiding.html)
