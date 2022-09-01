@@ -15,3 +15,15 @@ For slides: pic on [scientific method](https://www.sciencebuddies.org/science-fa
 ## The computing in particle physics
 
 ## Today's landscape in particle physics
+
+[LHCb discoveries on symmetry magazine](https://www.symmetrymagazine.org/article/lhcb-discovers-longest-lived-exotic-matter-yet)
+
+
+
+See also
+I curated some resources for the curious:
+* Symmetry Magazine
+* Interactions.org https://www.interactions.org/ 
+* CERN Courier
+* 
+
