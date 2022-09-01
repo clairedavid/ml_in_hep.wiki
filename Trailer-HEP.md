@@ -29,5 +29,5 @@ I curated some resources for the curious:
 * Symmetry Magazine
 * Interactions.org https://www.interactions.org/ 
 * CERN Courier
-* 
+* LHC in numbers [Facts and Figures](https://home.cern/resources/faqs)
 
