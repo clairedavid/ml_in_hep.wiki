@@ -4,9 +4,9 @@
 ## General
 
 * [Awesome Machine Learning Visualizations](https://medium.com/analytics-vidhya/awesome-machine-learning-visualizations-5208f1617ec5)
-** [Visual Introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) (scroll-down website on DTs)
+  * [Visual Introduction to Machine Learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/) (scroll-down website on DTs)
 
-** Symmetry Magazine 2018 [ML proliferates in particle physics](https://www.symmetrymagazine.org/article/machine-learning-proliferates-in-particle-physics) 
+  * Symmetry Magazine 2018 [ML proliferates in particle physics](https://www.symmetrymagazine.org/article/machine-learning-proliferates-in-particle-physics) 
 
 * Review on Machine Learning for Neutrino Experiments [arXiv:2008.01242](https://arxiv.org/pdf/2008.01242.pdf)
 
