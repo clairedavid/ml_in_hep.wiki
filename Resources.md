@@ -15,3 +15,5 @@
 
 ## Neural Networks
 * [Everything you need to know about Neural Networks and Backpropagation](https://towardsdatascience.com/everything-you-need-to-know-about-neural-networks-and-backpropagation-machine-learning-made-easy-e5285bc2be3a) _Coursera notations_
+
+* GNN at LHC, page 8 from [Applications and Techniques for Fast Machine Learning in Science](https://arxiv.org/pdf/2110.13041.pdf)
