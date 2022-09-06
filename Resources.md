@@ -21,3 +21,11 @@
 
 ### GNN
 * GNN at LHC, page 8 from [Applications and Techniques for Fast Machine Learning in Science](https://arxiv.org/pdf/2110.13041.pdf)
+
+
+
+## For curious minds about particle physics
+
+* www.particlebites.com
+* Symmetry Magazine
+* Interactions.org
