@@ -11,6 +11,9 @@ For slides:
 * LHC in numbers [Facts and Figures](https://home.cern/resources/faqs/facts-and-figures-about-lhc)
 * Spin-offs 
 
+## How do we analyse data?
+[Data Reconstruction in Modern Particle Physics](https://indico.cern.ch/event/450743/contributions/1116437/attachments/1220916/1784836/iCSC_DSaunders_Print.pdf) 
+
 ## The maths in particle physics
 
 ### In the theory
