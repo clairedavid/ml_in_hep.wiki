@@ -29,3 +29,6 @@
 * www.particlebites.com
 * Symmetry Magazine
 * Interactions.org
+
+My research
+* [What is the DUNE experiment? Dr. Don Lincoln (10 min)](https://www.youtube.com/watch?v=2os1rfVXRCM)
