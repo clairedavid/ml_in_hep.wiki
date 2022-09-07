@@ -14,6 +14,10 @@
 * [Applications and Techniques for Fast Machine Learning in Science](https://arxiv.org/pdf/2110.13041.pdf)
 * Review on Machine Learning for Neutrino Experiments [arXiv:2008.01242](https://arxiv.org/pdf/2008.01242.pdf)
 
+## Coursera
+
+* [Coursera ML Dashboard](https://docs.google.com/document/d/1tltJGefAuj1QtnyJXvXQteRhte5SgDKgoM1Lwn_MbNQ/edit#)
+
 ## Neural Networks
 
 ### Intro to NN:
