@@ -10,6 +10,7 @@ For slides:
 * graph on particle "from concept to discovery" [image](https://external-preview.redd.it/FjCgC3Vz3uzfthWC_bBOz2odTdsA1BFrSbwHkm739FY.png?auto=webp&s=a99e04e27ee86cb279bc6de9c75d6b5d68828a89)
 * LHC in numbers [Facts and Figures](https://home.cern/resources/faqs/facts-and-figures-about-lhc)
 * Spin-offs 
+* [ATLAS pizza slide](https://cds.cern.ch/record/1505342)
 
 ## How do we analyse data?
 [Data Reconstruction in Modern Particle Physics](https://indico.cern.ch/event/450743/contributions/1116437/attachments/1220916/1784836/iCSC_DSaunders_Print.pdf) 
