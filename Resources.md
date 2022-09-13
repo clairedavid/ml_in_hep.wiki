@@ -13,6 +13,7 @@
 
 * [Applications and Techniques for Fast Machine Learning in Science](https://arxiv.org/pdf/2110.13041.pdf)
 * Review on Machine Learning for Neutrino Experiments [arXiv:2008.01242](https://arxiv.org/pdf/2008.01242.pdf)
+* Schwartz, [Modern Machine Learning and Particle Physics](https://hdsr.mitpress.mit.edu/pub/xqle7lat/release/5)
 
 ## Coursera
 
