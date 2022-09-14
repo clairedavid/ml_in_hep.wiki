@@ -34,7 +34,6 @@ I curated some resources for the curious:
 * Symmetry Magazine
 * Interactions.org https://www.interactions.org/ 
 * CERN Courier
-* LHC in numbers [Facts and Figures](https://home.cern/resources/faqs)
 
 More technical:
 * [Particle Data Group (PDG)](https://pdg.lbl.gov/2022), an international collaboration that provides a comprehensive [reviews](https://pdg.lbl.gov/2022/reviews/contents_sports.html) written by the world's experts in particle physics and cosmology.
