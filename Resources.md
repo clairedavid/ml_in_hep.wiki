@@ -15,6 +15,10 @@
 * Review on Machine Learning for Neutrino Experiments [arXiv:2008.01242](https://arxiv.org/pdf/2008.01242.pdf)
 * Schwartz, [Modern Machine Learning and Particle Physics](https://hdsr.mitpress.mit.edu/pub/xqle7lat/release/5)
 
+* [Steps of a ML project (Wiki Fr)](https://fr.wikipedia.org/wiki/Apprentissage_automatique#%C3%89tapes_d'un_projet_d'apprentissage_automatique) 
+
+
+
 ## Coursera
 
 * [Coursera ML Dashboard](https://docs.google.com/document/d/1tltJGefAuj1QtnyJXvXQteRhte5SgDKgoM1Lwn_MbNQ/edit#)
