@@ -28,6 +28,8 @@
 * GNN at LHC, page 8 from [Applications and Techniques for Fast Machine Learning in Science](https://arxiv.org/pdf/2110.13041.pdf)
 * [Novel deep learning methods for track reconstruction](https://indico.cern.ch/event/658267/papers/2881175/files/8245-HEP_TrkX_CTD2018_Proceedings_2.pdf)
 
+### GAN
+"simulate gravitational lensing for dark-matter research" [source](https://www.simplilearn.com/tutorials/deep-learning-tutorial/deep-learning-algorithm)
 
 ## For curious minds about particle physics
 
