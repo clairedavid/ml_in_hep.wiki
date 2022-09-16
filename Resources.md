@@ -17,7 +17,8 @@
 
 * [Steps of a ML project (Wiki Fr)](https://fr.wikipedia.org/wiki/Apprentissage_automatique#%C3%89tapes_d'un_projet_d'apprentissage_automatique) 
 
-
+## Flow
+* coloured pic in ["The Data Science Process"](https://towardsdatascience.com/the-data-science-process-a19eb7ebc41b)
 
 ## Coursera
 
