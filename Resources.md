@@ -3,6 +3,8 @@
 
 ## General
 
+* Don Cowan [The Science of Machine Learning](https://www.ml-science.com)
+
 * Thesis [Machine Learning in High-Energy Physics](https://www.diva-portal.org/smash/get/diva2:1597833/FULLTEXT02) (supervisors Sandin and Hoecker) 
   * cool figures on Graph Networks
 
