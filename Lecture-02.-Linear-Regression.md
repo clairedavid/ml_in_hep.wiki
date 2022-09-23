@@ -13,11 +13,11 @@
 
 Not
 
-```{figure} ../images/lec02_2_normalizedContour.png
+{figure} ../images/lec02_2_normalizedContour.png
 ---
   name: normalizedContour
   width: 100%
 ---
  . The 3D rendering the figure above. The $b$ stands for _bias_, a term similar to the offset $\theta_0$ that you will see in the literature (especially with neural networks).  
  <sub>Source: [deeplearning.ai](https://www.deeplearning.ai) | Andrew Ng</sub>
-```
+
