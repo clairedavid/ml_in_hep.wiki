@@ -1,3 +1,11 @@
+## To add
+
+[Need of Feature Scaling: when, when not](https://www.enjoyalgorithms.com/blog/need-of-feature-scaling-in-machine-learning)
+
+
+
+## Not inserted 
+
 * Good code + animated gif (red data points and plane) [here](https://gist.github.com/aricooperdavis/c658fc1c5d9bdc5b50ec94602328073b)
 
 ```    \begin{align*}
