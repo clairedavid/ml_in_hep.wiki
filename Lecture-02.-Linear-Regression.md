@@ -2,7 +2,7 @@
 
 [Need of Feature Scaling: when, when not](https://www.enjoyalgorithms.com/blog/need-of-feature-scaling-in-machine-learning)
 
-[Linear Regression with Outliers](http://www.stat.yale.edu/Courses/1997-98/101/linreg.htm)
+[Linear Regression, Yale.edu](http://www.stat.yale.edu/Courses/1997-98/101/linreg.htm), $r^2$ value and outliers
 
 
 ## Not inserted 
