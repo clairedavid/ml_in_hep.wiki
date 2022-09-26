@@ -5,7 +5,7 @@
 
 * Don Cowan [The Science of Machine Learning](https://www.ml-science.com)
 
-* Thesis [Machine Learning in High-Energy Physics](https://www.diva-portal.org/smash/get/diva2:1597833/FULLTEXT02) (supervisors Sandin and Hoecker) 
+* Thesis [Machine Learning in High-Energy Physics](https://www.diva-portal.org/smash/get/diva2:1597833/FULLTEXT02) (supervisors Sandin and Hoecker)
   * cool figures on Graph Networks
 
 * [Awesome Machine Learning Visualizations](https://medium.com/analytics-vidhya/awesome-machine-learning-visualizations-5208f1617ec5)
@@ -29,7 +29,7 @@
 * [Coursera ML Dashboard](https://docs.google.com/document/d/1tltJGefAuj1QtnyJXvXQteRhte5SgDKgoM1Lwn_MbNQ/edit#)
 
 ## Gradient Descent
-* [Colorado Prof. Michael Paul Optimization and Gradient Descent](https://cmci.colorado.edu/classes/INFO-4604/files/slides-4_optimization.pdf): stochastic, convex function
+* [Colorado Prof. Michael Paul Optimization and Gradient Descent](https://cmci.colorado.edu/classes/INFO-4604/files/slides-4_optimization.pdf): stochastic, revisiting perceptron, convex function
 * Image local min/max [mathsisfun](https://www.mathsisfun.com/definitions/extrema.html)
 
 ## Neural Networks
