@@ -28,10 +28,17 @@
 
 * [Coursera ML Dashboard](https://docs.google.com/document/d/1tltJGefAuj1QtnyJXvXQteRhte5SgDKgoM1Lwn_MbNQ/edit#)
 
+## Gradient Descent
+* [Colorado Prof. Michael Paul Optimization and Gradient Descent](https://cmci.colorado.edu/classes/INFO-4604/files/slides-4_optimization.pdf): stochastic, convex function
+* Image local min/max [mathsisfun](https://www.mathsisfun.com/definitions/extrema.html)
+
 ## Neural Networks
 
 ### Intro to NN:
 * [Everything you need to know about Neural Networks and Backpropagation](https://towardsdatascience.com/everything-you-need-to-know-about-neural-networks-and-backpropagation-machine-learning-made-easy-e5285bc2be3a) _Coursera notations_
+
+### Overview
+* [NN Architecture & Deep Learning (YouTube)](https://www.youtube.com/watch?v=oJNHXPs0XDk)
 
 ### GNN
 * GNN at LHC, page 8 from [Applications and Techniques for Fast Machine Learning in Science](https://arxiv.org/pdf/2110.13041.pdf)
