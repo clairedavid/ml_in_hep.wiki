@@ -4,8 +4,7 @@ Aurelien Barrau commente les utilisations :
 - standardisation du recrutement via CV lus par des machines
 - finance : personne ne sait comment ils fonctionnent 
 
-
-https://youtu.be/VajcUf7xRTQ?t=2047 
+Soure: Univershifte [YouTube at t = 2047](https://youtu.be/VajcUf7xRTQ?t=2047) 
 
 * Standing with Dr. Timnit Gebru, [Medium article, Google Walkout For Real Change](https://googlewalkout.medium.com/standing-with-dr-timnit-gebru-isupporttimnit-believeblackwomen-6dadc300d382)
 
