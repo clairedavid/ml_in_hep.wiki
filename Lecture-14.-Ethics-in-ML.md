@@ -6,3 +6,6 @@ Aurelien Barrau commente les utilisations :
 
 
 https://youtu.be/VajcUf7xRTQ?t=2047 
+
+* Standing with Dr. Timnit Gebru, [Medium article, Google Walkout For Real Change](https://googlewalkout.medium.com/standing-with-dr-timnit-gebru-isupporttimnit-believeblackwomen-6dadc300d382)
+
