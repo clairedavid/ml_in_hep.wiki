@@ -35,6 +35,56 @@ empirical evidence shows that taking lots of small steps in the right direction
 results in better predictions  with a testing dataset, i.e. lower variance.
 
 
+### GB Classification
+Start by an initial guess. 
+Using GBoost for classification, the initial prediction for every samples is the log of the odds (an equivalent of the average for log reg).
+
+log ( N[y = 1] / N[y=0])
+
+put it initial leaf.
+
+How to proceed now with classification? 
+
+Easiest way is to convert the log(odds) as probability. 
+Done with the logistic function: 
+p(y=1) = e(log(odds)) / ( 1 + e (log(odds))  = 1 / ( 1 + e( - log(odds) ) )
+
+Since p > 0.5, we can classify everyone in the training dataset as y = 1.
+
+But this will not be accurate for samples y = 1. An error will be made between the prediction and the observed value. We compute the error, named pseudo-residuals. These are called pseudo-residuals because..... lin-reg. Not lin-reg here. Sometimes literature quotes residuals for short ().
+
+Pseudo-Residuals on a graph: 
+
+Now calculating residuals --> in extra column.
+
+Then building a tree using same input features but 'fitting the residuals'. 
+
+Limiting number of leaves in the tree. Here 3. In practice 8 - 32.
+
+Now let's calculate output value for the leaves. 
+
+A leaf with a single residual has an output value of ... ? 
+Predictions are in terms of the log(odds). Whereas the leaf is derived from a probability. 
+
+Sum Residual_i (in the leaf)
+___________________
+Sum [ Previous Proba i x ( 1 - Previous Proba i) ]
+
+(deriv in part 4)
+
+Now we update our predictions by combining the initial leaf with the new tree.
+
+
+
+
+
+
+
+
+
+
+ 
+
 
 
 
