@@ -5,9 +5,9 @@ https://colab.research.google.com/github/ageron/handson-ml2/blob/master/06_decis
 
 
 Using Harrison's dataset
-[] Intro
-[] Decision Tree
-[] Random Forest
-[] Make a ROC curve : compare performance
-[] AdaBoost
-[] Add to ROC curve 
+1. Intro
+1. Decision Tree
+1. Random Forest
+1. Make a ROC curve : compare performance
+1. AdaBoost
+1. Add to ROC curve 
