@@ -1,3 +1,6 @@
+## Don't forget
+Need to talk about Stochastic Gradient (Boosting)
+
 ## Pics
 good graphset here on under/overfitting yes/no algorithmic: https://datascience.foundation/sciencewhitepaper/underfitting-and-overfitting-in-machine-learning 
 
