@@ -6,6 +6,7 @@ https://colab.research.google.com/github/ageron/handson-ml2/blob/master/06_decis
 
 Using Harrison's dataset
 1. Intro
+1. The manual decision stump
 1. Decision Tree
 1. Random Forest
 1. Make a ROC curve : compare performance
