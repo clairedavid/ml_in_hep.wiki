@@ -11,3 +11,6 @@ good graphset here on under/overfitting yes/no algorithmic: https://datascience.
 
 ## Keras
 Keras examples on under/over fitting: https://curiousily.com/posts/hackers-guide-to-fixing-underfitting-and-overfitting-models/ 
+
+## TensorFlow
+Playground  https://playground.tensorflow.org 
