@@ -1,7 +1,8 @@
 
-Perhaps some TensorFlow playground? 
 
-https://playground.tensorflow.org 
+## Activation Functions
+
+Why are the functions called linear unit if they are not linear?
 
 ## Exam idea:
 
