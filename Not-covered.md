@@ -10,7 +10,7 @@ Removed the GNN lecture (9)
 
 Before the 10 tutorial ambition:
 
-  - caption: Tutorials
+    - caption: Tutorials
     numbered: true
     chapters:
     - file: tutorials/t01_python
