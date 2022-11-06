@@ -6,3 +6,6 @@ Source Neural Network Loss Functions https://programmathically.com/an-introducti
 
 
 Stats Exchange Question Derivation of Recursive equation NN https://stats.stackexchange.com/questions/157129/how-to-derive-the-recursive-equation-for-back-propagation-for-neural-networks-fo 
+
+
+Lukas Heinrich's Autom Diff Tutorial (PyHEP 2020) https://indico.cern.ch/event/882824/timetable/#45-introduction-to-automatic-d 
