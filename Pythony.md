@@ -26,3 +26,7 @@ if isinstance(x, np.ndarray):
 else:
     print("Type is not np.array")
 ```
+Meh:
+```python
+print(type(my_array))
+```
