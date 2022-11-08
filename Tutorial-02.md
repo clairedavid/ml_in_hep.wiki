@@ -15,6 +15,8 @@ Using Harrison's dataset
 1. Bonus: XGBoost (?)
 
 
+When to add the validation - overlay - training curves? 
+
 ## Gradient Boosting in Python/Scikit-Learn
 Excellent source 
 https://towardsdatascience.com/gradient-boosting-classification-explained-through-python-60cc980eeb3d 
