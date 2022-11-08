@@ -12,6 +12,7 @@ Using Harrison's dataset
 1. Make a ROC curve : compare performance
 1. AdaBoost
 1. Add to ROC curve 
+1. Bonus: XGBoost (?)
 
 
 ## Gradient Boosting in Python/Scikit-Learn
