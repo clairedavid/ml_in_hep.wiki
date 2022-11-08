@@ -17,6 +17,8 @@ Using Harrison's dataset
 
 When to add the validation - overlay - training curves? 
 
+Seaborn? That would be good for them. Or assignment? Feature importance!
+
 ## Gradient Boosting in Python/Scikit-Learn
 Excellent source 
 https://towardsdatascience.com/gradient-boosting-classification-explained-through-python-60cc980eeb3d 
