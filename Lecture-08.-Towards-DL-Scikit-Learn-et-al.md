@@ -1,3 +1,6 @@
+## Part 2
+Learning Rate Scheduling -> python plot https://www.kaggle.com/code/maniklakherwal/learning-learning-rate-scheduling/notebook 
+
 ## PyTorch
 
 Learning Rate Schedulers: https://d2l.ai/chapter_optimization/lr-scheduler.html 
