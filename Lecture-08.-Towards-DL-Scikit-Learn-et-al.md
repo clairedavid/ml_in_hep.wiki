@@ -16,6 +16,10 @@ terminal velocity is equal to 10 times the gradient times the learning rate, so 
 
 Lecture 8, Cornell https://www.cs.cornell.edu/courses/cs6787/2019fa/lectures/Lecture8.pdf 
 
+A brief history of learning rate schedulers and adaptive optimizers https://spell.ml/blog/lr-schedulers-and-adaptive-optimizers-YHmwMhAAACYADm6F 
+
+
+
 
 ## PyTorch
 
