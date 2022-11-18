@@ -14,6 +14,9 @@ learning rate η multiplied by 1 (ignoring the sign). For example, if β = 0.9, 
 terminal velocity is equal to 10 times the gradient times the learning rate, so Momen‐ tum optimization ends up going 10 times faster than Gradient Descent!
 
 
+Lecture 8, Cornell https://www.cs.cornell.edu/courses/cs6787/2019fa/lectures/Lecture8.pdf 
+
+
 ## PyTorch
 
 Learning Rate Schedulers: https://d2l.ai/chapter_optimization/lr-scheduler.html 
