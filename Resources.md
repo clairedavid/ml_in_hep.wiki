@@ -21,6 +21,8 @@
 
 * cpoptic ML for Software Engineers [github](https://github.com/cpoptic/machine-learning-for-software-engineers) 
 
+* Geron's [Notebook 4 Training Linear Models](https://colab.research.google.com/github/ageron/handson-ml2/blob/master/04_training_linear_models.ipynb)
+
 ## Flow
 * coloured pic in ["The Data Science Process"](https://towardsdatascience.com/the-data-science-process-a19eb7ebc41b)
 
