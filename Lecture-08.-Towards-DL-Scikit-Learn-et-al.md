@@ -19,7 +19,27 @@ Lecture 8, Cornell https://www.cs.cornell.edu/courses/cs6787/2019fa/lectures/Lec
 A brief history of learning rate schedulers and adaptive optimizers https://spell.ml/blog/lr-schedulers-and-adaptive-optimizers-YHmwMhAAACYADm6F 
 
 
+# Part 3
 
+### Not put:
+```python
+from sklearn.model_selection import GridSearchCV
+
+param_grid = [
+    {'n_estimators': [3, 10, 30], 'max_features': [2, 4, 6, 8]},
+    {'bootstrap': [False], 'n_estimators': [3, 10], 'max_features': [2, 3, 4]},
+]
+forest_reg = RandomForestRegressor()
+
+grid_search = GridSearchCV(forest_reg, param_grid, cv=5,
+                           scoring='neg_mean_squared_error',
+                           return_train_score=True)
+
+grid_search.fit(housing_prepared, housing_labels)
+```
+<sub>From Aurélien Géron, _Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow_ (Second Edition)</sub>
+
+Why? found stuff on Scikit-Learn that is better.
 
 ## PyTorch
 
