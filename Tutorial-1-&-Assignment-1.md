@@ -27,3 +27,7 @@ Regularization in multi-lin-reg: https://machinelearningmedium.com/2017/09/11/re
 
 ## Regularization
 Some code on regularization: https://neptune.ai/blog/fighting-overfitting-with-l1-or-l2-regularization 
+
+# Assignment 1
+
+Draw a plane: look at p.218 Geron in Dim Red. Perhaps an associated notebook to draw the plane! 
