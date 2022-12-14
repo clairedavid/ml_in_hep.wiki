@@ -2,7 +2,10 @@
 
 Valid samples never used.
 
-Proba Scikit: ? 
+Proba: is the reasoning done legit? It gets the proba only in the last leaf ... 
+
+
+Scikit: ? 
 
 
 ## Should be BDTs
