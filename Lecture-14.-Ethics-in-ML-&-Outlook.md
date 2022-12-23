@@ -5,7 +5,10 @@ Aurelien Barrau commente les utilisations :
 - standardisation du recrutement via CV lus par des machines
 - finance : personne ne sait comment ils fonctionnent 
 
-Soure: Univershifte [YouTube at t = 2047](https://youtu.be/VajcUf7xRTQ?t=2047) 
+Source: Univershifte [YouTube at t = 2047](https://youtu.be/VajcUf7xRTQ?t=2047) 
+
+- chatGPT
+[I damn forgot what I wanted to write here!]
 
 ## Articles/Websites to study
 
