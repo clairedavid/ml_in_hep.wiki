@@ -7,8 +7,8 @@ Aurelien Barrau commente les utilisations :
 
 Source: Univershifte [YouTube at t = 2047](https://youtu.be/VajcUf7xRTQ?t=2047) 
 
-- chatGPT
-[I damn forgot what I wanted to write here!]
+### chatGPT
+* [Webinar: Will AI-generated text (like ChatGPT) kill writing assignments?](https://www.youtube.com/watch?v=LgtDe7ufSRA)
 
 ## Articles/Websites to study
 
