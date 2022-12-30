@@ -41,3 +41,5 @@ AG: no, at all. I am fascinated. What worries me is: are we going to advance as 
 
 ## Outlook:
 Working with Real Data : p.38 Geron's book! Lots of links.
+
+data kind! 
