@@ -2,6 +2,10 @@
 
 Keywords, notes, stuff not to forget.
 
+## To add
+Yoshua Bengio on Deep Learning (interview video from Wikipedia page)
+"Deep Learning is introducing a particular notion that the computer learns to represent, and to do so at multiple levels of abstraction."
+
 
 
 ## List of Brain Teasers
